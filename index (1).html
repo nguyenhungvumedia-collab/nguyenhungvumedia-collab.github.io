@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vận tải Kim Thanh</title>
+<meta name="claude:search" content="Trang web giới thiệu hộ kinh doanh vận tải hàng hóa Kim Thanh ở Ba Tri, Bến Tre, chạy xe tải: dịch vụ, đội xe, bảng giá, công cụ ước tính cước và form đặt xe. Giao diện nền cam an toàn, chữ đen nhựa đường, minh họa xe tải chạy trên đường cao tốc. Giống một landing page công ty logistics, chành xe, chuyển nhà trọn gói.">
+<meta name="description" content="Hộ kinh doanh Vận tải hàng hóa Nguyễn Thị Kim Thanh, Ba Tri, Bến Tre: xe ô tô tải chở hàng trong tỉnh và liên tỉnh. Điện thoại 0982 740 412.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--or:#f26a1b;--or2:light-dark(#fff1e8,#2a1a10);
+--bg:light-dark(#ffffff,#121417);--ink:light-dark(#1c1f24,#eef0f2);--mut:light-dark(#555b64,#a9b0b9);
+--asp:#1c1f24;--line:light-dark(#e4e6ea,#2b2f35);--card:light-dark(#f6f7f8,#1a1d21);--yl:#ffd23f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{line-height:1.1;margin:0 0 .5em;font-weight:800}
+h1{font-size:clamp(34px,5.2vw,54px)}
+h2{font-size:clamp(28px,3.6vw,42px)}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 1em}
+.band{padding-block:clamp(44px,6vw,88px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin-inline:auto}
+.lead{font-size:18px;color:var(--mut);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:700;font-size:16px;line-height:1;font-family:inherit;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.dk{background:var(--asp);color:#fff}
+.btn.wt{background:#fff;color:var(--asp)}
+.btn.ol{border-color:currentColor;background:transparent;color:inherit}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--yl);outline-offset:2px}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:var(--asp);color:#fff}
+header .in{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none;white-space:nowrap}
+.logo i{width:34px;height:34px;border-radius:8px;background:var(--or);display:grid;place-items:center;font-style:normal}
+nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+nav a{padding:10px 12px;text-decoration:none;font-weight:500;white-space:nowrap;border-radius:8px}
+nav a:hover{background:#ffffff1a}
+.hot{background:var(--or);padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none;white-space:nowrap}
+@media(max-width:860px){nav{display:none}.hot{margin-left:auto}}
+
+/* hero */
+.hero{background:var(--or);color:var(--asp);padding-bottom:0}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:center}
+.hero h1{color:var(--asp)}
+.hero .lead{color:#3a2414}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:32px;padding-bottom:40px}
+.facts b{display:block;font-size:30px;line-height:1}
+.facts span{font-size:14px}
+.scene{width:100%;height:auto;display:block}
+.road{background:var(--asp);height:18px;border-top:4px solid #2b2f35}
+@media(max-width:860px){.hero .in{grid-template-columns:1fr}.facts{padding-bottom:8px}}
+
+/* services */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:32px}
+.svc{background:var(--card);border-radius:14px;padding:24px}
+.svc svg{width:44px;height:44px;margin-bottom:14px;color:var(--or)}
+.svc p{color:var(--mut);margin:0}
+
+/* fleet */
+.fleet{background:var(--asp);color:#eef0f2}
+.fleet .lead{color:#b8bec6}
+.trucks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px;margin-top:32px}
+.tk{background:#262a30;border-radius:14px;padding:22px}
+.tk svg{width:100%;height:84px;display:block;margin-bottom:12px}
+.tk h3{display:flex;justify-content:space-between;gap:10px}
+.tk h3 small{color:var(--yl);font-size:15px}
+.tk dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0 0;font-size:15px}
+.tk dt{color:#9aa2ac}.tk dd{margin:0}
+.bar{height:8px;background:#3a3f47;border-radius:4px;margin-top:14px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--or)}
+.tk .bl{font-size:13px;color:#9aa2ac;margin-top:6px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:0;margin-top:32px;counter-reset:s}
+.st{padding:20px 20px 20px 0;border-top:4px solid var(--or);position:relative}
+.st::before{counter-increment:s;content:counter(s);position:absolute;top:-20px;left:0;width:36px;height:36px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;font-weight:800}
+.st h3{margin-top:24px}
+.st p{color:var(--mut);margin:0}
+
+/* price */
+.price{background:var(--or2)}
+.pz{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;margin-top:32px;align-items:start}
+@media(max-width:860px){.pz{grid-template-columns:1fr}}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--bg);border-radius:14px;overflow:hidden}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--asp);color:#fff;font-weight:700;font-size:15px}
+td:not(:first-child),th:not(:first-child){text-align:right;white-space:nowrap}
+.note{font-size:14px;color:var(--mut);margin-top:12px}
+.calc{background:var(--bg);border-radius:14px;padding:24px;border:2px solid var(--or)}
+label{display:block;font-weight:500;font-size:15px;margin:14px 0 6px}
+input,select,textarea{width:100%;min-height:48px;font-size:16px;font-family:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+textarea{min-height:96px;resize:vertical}
+.chk{display:flex;align-items:center;gap:10px;font-weight:400;margin-top:14px;min-height:44px}
+.chk input{width:22px;min-height:22px;height:22px;accent-color:var(--or)}
+.total{margin-top:18px;padding-top:16px;border-top:2px dashed var(--line)}
+.total b{display:block;font-size:clamp(30px,4vw,40px);color:var(--or);line-height:1.1}
+.total span{font-size:14px;color:var(--mut)}
+
+/* book */
+.bk{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:36px;align-items:start}
+@media(max-width:860px){.bk{grid-template-columns:1fr}}
+form .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 16px}
+@media(max-width:520px){form .row{grid-template-columns:1fr}}
+.ct{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px}
+.ct li{display:flex;gap:14px;align-items:flex-start}
+.ct svg{width:24px;height:24px;flex:none;color:var(--or);margin-top:3px}
+.ok{display:none;margin-top:18px;background:var(--card);border-radius:12px;padding:18px;border-left:6px solid var(--or)}
+.ok.on{display:block}
+.ok pre{white-space:pre-wrap;font-size:15px;line-height:1.5;font-family:inherit;margin:8px 0 12px}
+.err{color:#c62828;font-size:14px;min-height:1.2em;margin-top:8px}
+
+/* areas + faq */
+.areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.areas span{padding:8px 14px;border-radius:999px;background:var(--card);font-weight:500}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:18px 0;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+summary::after{content:"+";color:var(--or);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);margin:0 0 18px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px}
+@media(max-width:860px){.two{grid-template-columns:1fr;gap:28px}}
+
+footer{background:var(--asp);color:#c8cdd3;font-size:15px}
+footer .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px}
+footer h3{color:#fff;font-size:17px}
+footer p{margin:0 0 6px}
+.cp{border-top:1px solid #2f343b;margin-top:32px;padding-top:18px;font-size:14px;color:#8d949d}
+.sample{font-size:13px;opacity:.75}
+@media(prefers-reduced-motion:no-preference){.wheel{animation:spin 1.2s linear infinite;transform-box:fill-box;transform-origin:center}.dash{animation:mv 1.2s linear infinite}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes mv{to{transform:translateX(-120px)}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="in">
+    <a class="logo" href="#top"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M2 6h11v9H2zM13 9h4l4 4v2h-8z"/><circle cx="6" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></i>Vận tải Kim Thanh</a>
+    <nav>
+      <a href="#dich-vu">Dịch vụ</a>
+      <a href="#doi-xe">Đội xe</a>
+      <a href="#bang-gia">Bảng giá</a>
+      <a href="#quy-trinh">Quy trình</a>
+      <a href="#hoi-dap">Hỏi đáp</a>
+    </nav>
+    <a class="hot" data-tel href="tel:0982740412">0982 740 412</a>
+  </div>
+</header>
+
+<section class="band hero" id="top">
+  <div class="in">
+    <div>
+      <h1>Xe tải chở hàng từ Ba Tri đi khắp các tỉnh</h1>
+      <p class="lead">Hộ kinh doanh vận tải hàng hóa bằng xe ô tô tải, hoạt động từ năm 2004 tại Ba Tri, Bến Tre. Nhận hàng tận nơi, chở trong tỉnh và liên tỉnh, báo giá trước khi chạy.</p>
+      <div class="cta">
+        <a class="btn dk" href="#dat-xe">Đặt xe ngay</a>
+        <a class="btn ol" href="#bang-gia">Ước tính cước</a>
+      </div>
+      <div class="facts">
+        <div><b>22 năm</b><span>hoạt động, từ 2004</span></div>
+        <div><b>Ba Tri</b><span>bãi xe tại Bến Tre</span></div>
+        <div><b data-phone>0982 740 412</b><span>gọi đặt xe</span></div>
+      </div>
+    </div>
+    <svg class="scene" viewBox="0 0 640 400" role="img" aria-label="Xe tải chở hàng chạy trên đường">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb27a"/><stop offset="1" stop-color="#f26a1b"/></linearGradient>
+        <linearGradient id="box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3e6ea"/></linearGradient>
+        <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f3640"/><stop offset="1" stop-color="#1c1f24"/></linearGradient>
+        <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bfe3f5"/><stop offset="1" stop-color="#6fa8c4"/></linearGradient>
+        <clipPath id="clipRoad"><rect x="0" y="316" width="640" height="84"/></clipPath>
+      </defs>
+      <circle cx="520" cy="96" r="54" fill="#ffd23f" opacity=".9"/>
+      <path d="M0 250 Q90 190 190 232 T390 214 T640 226 V320 H0Z" fill="#f58a45"/>
+      <path d="M0 280 Q120 236 250 268 T520 254 T640 262 V320 H0Z" fill="#e0591a"/>
+      <g fill="#c74c12">
+        <rect x="40" y="226" width="34" height="62"/><rect x="80" y="246" width="26" height="42"/><rect x="560" y="214" width="40" height="74"/><rect x="530" y="240" width="24" height="48"/>
+      </g>
+      <rect x="0" y="312" width="640" height="88" fill="#1c1f24"/>
+      <rect x="0" y="312" width="640" height="6" fill="#2b2f35"/>
+      <g clip-path="url(#clipRoad)"><g class="dash" fill="#ffd23f">
+        <rect x="0" y="360" width="60" height="7" rx="2"/><rect x="120" y="360" width="60" height="7" rx="2"/><rect x="240" y="360" width="60" height="7" rx="2"/><rect x="360" y="360" width="60" height="7" rx="2"/><rect x="480" y="360" width="60" height="7" rx="2"/><rect x="600" y="360" width="60" height="7" rx="2"/><rect x="720" y="360" width="60" height="7" rx="2"/>
+      </g></g>
+      <ellipse cx="320" cy="340" rx="230" ry="12" fill="#000" opacity=".35"/>
+      <!-- container -->
+      <rect x="100" y="150" width="300" height="160" rx="6" fill="url(#box)"/>
+      <rect x="100" y="150" width="300" height="14" rx="6" fill="#fff"/>
+      <rect x="100" y="290" width="300" height="20" fill="#cfd4da"/>
+      <g stroke="#d3d7dc" stroke-width="2"><line x1="160" y1="166" x2="160" y2="288"/><line x1="220" y1="166" x2="220" y2="288"/><line x1="280" y1="166" x2="280" y2="288"/><line x1="340" y1="166" x2="340" y2="288"/></g>
+      <rect x="122" y="196" width="256" height="58" rx="6" fill="#f26a1b"/>
+      <text x="250" y="234" text-anchor="middle" font-family="Be Vietnam Pro,sans-serif" font-weight="800" font-size="26" fill="#fff">KIM THANH</text>
+      <!-- cab -->
+      <path d="M404 186 H486 Q500 186 506 198 L536 250 Q540 258 540 268 V310 H404Z" fill="url(#cab)"/>
+      <path d="M418 198 H482 Q490 198 494 206 L518 250 H418Z" fill="url(#gl)"/>
+      <path d="M418 198 H450 L430 250 H418Z" fill="#fff" opacity=".25"/>
+      <rect x="404" y="290" width="138" height="20" fill="#111317"/>
+      <rect x="526" y="272" width="16" height="10" rx="2" fill="#ffd23f"/>
+      <rect x="440" y="262" width="22" height="5" rx="2" fill="#4a525c"/>
+      <!-- wheels -->
+      <g>
+        <circle cx="170" cy="314" r="28" fill="#111317"/><circle cx="170" cy="314" r="13" fill="#9aa2ac"/>
+        <g class="wheel"><circle cx="170" cy="314" r="13" fill="none" stroke="#5a616b" stroke-width="3" stroke-dasharray="6 5"/></g>
+        <circle cx="236" cy="314" r="28" fill="#111317"/><circle cx="236" cy="314" r="13" fill="#9aa2ac"/>
+        <g class="wheel"><circle cx="236" cy="314" r="13" fill="none" stroke="#5a616b" stroke-width="3" stroke-dasharray="6 5"/></g>
+        <circle cx="480" cy="314" r="28" fill="#111317"/><circle cx="480" cy="314" r="13" fill="#9aa2ac"/>
+        <g class="wheel"><circle cx="480" cy="314" r="13" fill="none" stroke="#5a616b" stroke-width="3" stroke-dasharray="6 5"/></g>
+      </g>
+      <!-- boxes waiting -->
+      <g>
+        <rect x="560" y="262" width="44" height="40" fill="#c98a4b"/><rect x="560" y="262" width="44" height="8" fill="#b37a40"/>
+        <rect x="570" y="230" width="32" height="32" fill="#d9a066"/><rect x="583" y="230" width="6" height="32" fill="#e8c08f"/>
+        <rect x="604" y="276" width="30" height="26" fill="#b37a40"/>
+      </g>
+    </svg>
+  </div>
+  <div class="road" style="margin-inline:calc(-1*max(5vw,16px))"></div>
+</section>
+
+<section class="band" id="dich-vu">
+  <div class="in">
+    <h2>Dịch vụ vận tải</h2>
+    <p class="lead">Một đầu mối cho mọi chuyến hàng: từ vài thùng hàng trong phố đến cả xe hàng đi liên tỉnh.</p>
+    <div class="grid" id="svcs"></div>
+  </div>
+</section>
+
+<section class="band fleet" id="doi-xe">
+  <div class="in">
+    <h2>Đội xe</h2>
+    <p class="lead">Xe thùng kín và thùng bạt, có định vị GPS, bảo hiểm hàng hóa theo chuyến. Chọn xe theo khối lượng và thể tích hàng.</p>
+    <div class="trucks" id="trucks"></div>
+  </div>
+</section>
+
+<section class="band" id="quy-trinh">
+  <div class="in">
+    <h2>Đặt xe trong 4 bước</h2>
+    <div class="steps">
+      <div class="st"><h3>Gửi yêu cầu</h3><p>Gọi điện, nhắn Zalo hoặc điền form: điểm đi, điểm đến, loại hàng.</p></div>
+      <div class="st"><h3>Nhận báo giá</h3><p>Báo giá trọn gói ngay khi nhận đủ thông tin, không phát sinh nếu đúng thông tin.</p></div>
+      <div class="st"><h3>Nhận hàng</h3><p>Xe tới đúng giờ hẹn, kiểm đếm và ký biên bản giao nhận.</p></div>
+      <div class="st"><h3>Giao và thanh toán</h3><p>Giao tận nơi, cập nhật hành trình. Thanh toán tiền mặt hoặc chuyển khoản, có hóa đơn.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band price" id="bang-gia">
+  <div class="in">
+    <h2>Bảng giá tham khảo</h2>
+    <p class="lead">Giá đã gồm xăng dầu và tài xế. Phí cầu đường, bốc xếp tính riêng theo thực tế.</p>
+    <div class="pz">
+      <div>
+        <div class="scroll"><table>
+          <thead><tr><th>Loại xe</th><th>10 km đầu</th><th>Km 11–50</th><th>Từ km 51</th></tr></thead>
+          <tbody id="ptab"></tbody>
+        </table></div>
+        <p class="note">Giá mẫu để minh họa, chủ hộ cập nhật giá thật trong phần dữ liệu ở cuối file. Đơn vị: đồng.</p>
+      </div>
+      <form class="calc" id="calc" aria-label="Ước tính cước">
+        <h3>Ước tính cước nhanh</h3>
+        <label for="cTruck">Loại xe</label>
+        <select id="cTruck"></select>
+        <label for="cKm">Quãng đường (km)</label>
+        <input id="cKm" type="number" min="1" max="2000" value="35" inputmode="numeric">
+        <label class="chk"><input id="cLoad" type="checkbox"> Cần bốc xếp (2 người)</label>
+        <label class="chk"><input id="cBack" type="checkbox"> Chiều về có hàng (giảm 30% chiều về)</label>
+        <div class="total"><span>Ước tính</span><b id="cOut">—</b><span id="cNote"></span></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="dat-xe">
+  <div class="in bk">
+    <div>
+      <h2>Đặt xe</h2>
+      <p class="lead">Điền thông tin hoặc gọi trực tiếp, chúng tôi sẽ gọi lại báo giá cho bạn.</p>
+      <ul class="ct">
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><div><b>Điện thoại / Zalo</b><br><a data-tel href="tel:0982740412">0982 740 412</a></div></li>
+        <li id="ctEmail"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm8 7 8-5H4z"/></svg><div><b>Email</b><br><a data-mail href="mailto:"></a></div></li>
+                <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7zm0 4.5A2.5 2.5 0 1 0 12 11.5 2.5 2.5 0 0 0 12 6.5z"/></svg><div><b>Địa chỉ</b><br>171/AĐ1, xã An Ngãi Trung, huyện Ba Tri, tỉnh Bến Tre</div></li>
+      </ul>
+      <p class="sample" style="margin-top:20px">Đội xe, bảng giá và khu vực phục vụ trên trang là số liệu mẫu.</p>
+    </div>
+    <form id="book" novalidate>
+      <div class="row">
+        <div><label for="fName">Họ tên</label><input id="fName" autocomplete="name"></div>
+        <div><label for="fPhone">Số điện thoại</label><input id="fPhone" type="tel" autocomplete="tel" inputmode="tel"></div>
+      </div>
+      <div class="row">
+        <div><label for="fFrom">Điểm nhận hàng</label><input id="fFrom" placeholder="An Ngãi Trung, Ba Tri"></div>
+        <div><label for="fTo">Điểm giao hàng</label><input id="fTo" placeholder="Quận 8, TP. HCM"></div>
+      </div>
+      <div class="row">
+        <div><label for="fTruck">Loại xe</label><select id="fTruck"></select></div>
+        <div><label for="fDate">Ngày nhận hàng</label><input id="fDate" type="date"></div>
+      </div>
+      <label for="fNote">Mô tả hàng hóa</label>
+      <textarea id="fNote" placeholder="Ví dụ: 20 thùng carton, 1 tủ lạnh, khoảng 1,5 tấn"></textarea>
+      <div class="err" id="fErr" role="alert"></div>
+      <button class="btn dk" type="submit" style="width:100%;margin-top:8px">Gửi yêu cầu đặt xe</button>
+      <div class="ok" id="ok">
+        <b>Đã tạo yêu cầu. Gửi nội dung này cho chúng tôi qua Zalo hoặc tin nhắn:</b>
+        <pre id="okTxt"></pre>
+        <div style="display:flex;flex-wrap:wrap;gap:10px">
+          <button class="btn dk" type="button" id="copy">Sao chép nội dung</button>
+          <a class="btn ol" data-zalo href="https://zalo.me/0982740412" target="_blank" rel="noopener">Mở Zalo</a>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="band" id="hoi-dap" style="background:var(--card)">
+  <div class="in two">
+    <div>
+      <h2>Khu vực phục vụ</h2>
+      <p class="lead">Xuất phát từ Ba Tri, Bến Tre. Nhận chở hàng theo chuyến đi các tỉnh.</p>
+      <div class="areas" id="areas"></div>
+    </div>
+    <div>
+      <h2>Hỏi đáp</h2>
+      <div id="faq"></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="in">
+    <div>
+      <h3>Hộ kinh doanh Vận tải hàng hóa Nguyễn Thị Kim Thanh</h3>
+      <p>Giấy chứng nhận đăng ký hộ kinh doanh số: 55G8002180</p>
+      <p>Đăng ký lần đầu ngày 02/07/2004, thay đổi lần thứ ba ngày 07/11/2014</p>
+      <p>Cơ quan cấp: Phòng Tài chính – Kế hoạch, UBND huyện Ba Tri</p>
+      <p>Ngành nghề: Kinh doanh vận tải hàng hóa bằng xe ô tô tải</p>
+      <p>Chủ hộ: Nguyễn Thị Kim Thanh</p>
+    </div>
+    <div>
+      <h3>Liên hệ</h3>
+      <p>Điện thoại / Zalo: <span data-phone>0982 740 412</span></p>
+      <p id="ftEmail">Email: <a data-mail href="mailto:"></a></p>
+      <p>Địa chỉ: 171/AĐ1, xã An Ngãi Trung, huyện Ba Tri, tỉnh Bến Tre</p>
+      <p>Địa điểm kinh doanh: các tuyến giao thông công cộng</p>
+    </div>
+    <div>
+      <h3>Giờ làm việc</h3>
+      <p>Nhận đơn qua điện thoại / Zalo</p>
+      <p>Hằng ngày, 6:00 – 20:00 (giờ mẫu)</p>
+    </div>
+  </div>
+  <div class="in cp" style="display:block">© <span id="yr"></span> Hộ kinh doanh Vận tải hàng hóa Nguyễn Thị Kim Thanh.</div>
+</footer>
+
+<script>
+{
+/* ====== DỮ LIỆU: sửa tại đây ====== */
+// Số điện thoại / Zalo: chỉ ghi chữ số, ví dụ '0982740412'
+const PHONE = '0982740412';
+// Email: ghi địa chỉ email, ví dụ 'vantaikimthanh@gmail.com'. Để trống '' thì ẩn mục email.
+const EMAIL = '';
+const svcs = [
+  ['Chở hàng trong tỉnh','Giao hàng cho cửa hàng, vựa, công trình trong ngày khắp Ba Tri và các huyện lân cận.','M3 7h11v8H3zM14 10h4l3 3v2h-7z|c6,17|c17,17'],
+  ['Vận tải liên tỉnh','Chở hàng đi TP. HCM và các tỉnh miền Tây, nhận ghép hàng hoặc bao nguyên xe.','M4 18 10 6l4 8 2-3 4 7z'],
+  ['Chuyển nhà, văn phòng','Tháo lắp, đóng gói, bốc xếp, bọc lót đồ dễ vỡ. Trọn gói, báo giá trước.','M3 11 12 4l9 7v9H3zM9 20v-6h6v6'],
+  ['Hàng cồng kềnh, máy móc','Sắt thép, vật liệu xây dựng, máy móc, có xe thùng bạt và xe nâng hạ.','M4 8h16v10H4zM8 8V5h8v3'],
+  ['Bốc xếp, kho bãi','Đội bốc xếp theo giờ, lưu kho ngắn ngày chờ giao.','M4 20V9l8-5 8 5v11zM8 20v-7h8v7'],
+  ['Hợp đồng dài hạn','Chạy theo tháng cho doanh nghiệp, giá ưu đãi, xuất hóa đơn đầy đủ.','M6 3h9l4 4v14H6zM9 12h7M9 16h7']
+];
+// [tên, tải trọng tấn, kích thước thùng, thể tích m3, giá 10km đầu, giá/km 11-50, giá/km từ 51, số xe]
+const trucks = [
+  ['Xe 1,25 tấn',1.25,'3,1 × 1,6 × 1,7 m',8,300000,12000,9000,4],
+  ['Xe 2,5 tấn',2.5,'4,3 × 1,8 × 1,8 m',14,450000,15000,11000,4],
+  ['Xe 5 tấn',5,'6,2 × 2,1 × 2,1 m',27,750000,20000,15000,3],
+  ['Xe 8 tấn',8,'7,5 × 2,3 × 2,3 m',40,1100000,26000,19000,1]
+];
+const LOAD_FEE = 400000;
+const areas = ['Ba Tri','Bến Tre','TP. HCM','Tiền Giang','Long An','Vĩnh Long','Trà Vinh','Cần Thơ','Đồng Tháp','Sóc Trăng'];
+const faq = [
+  ['Hàng hóa có được bảo hiểm không?','Mỗi chuyến đều có biên bản giao nhận. Hàng giá trị cao được mua bảo hiểm theo giá trị khai báo, phí tính riêng.'],
+  ['Có xuất hóa đơn không?','Có. Hộ kinh doanh có đăng ký kinh doanh hợp pháp, xuất hóa đơn theo yêu cầu khách hàng.'],
+  ['Đặt xe trước bao lâu?','Chở trong tỉnh có thể đặt trong ngày. Đi liên tỉnh nên đặt trước 1–2 ngày để giữ xe.'],
+  ['Giá có phát sinh không?','Giá báo trước là giá trọn gói theo thông tin bạn cung cấp. Chỉ phát sinh khi thay đổi điểm giao, chờ quá 30 phút hoặc thêm hàng.'],
+  ['Thanh toán thế nào?','Tiền mặt khi giao hàng hoặc chuyển khoản. Khách hợp đồng thanh toán cuối tháng.']
+];
+/* ================================== */
+
+const $ = id => document.getElementById(id);
+const ph = PHONE.replace(/\D/g,''), phTxt = ph.replace(/^(\d{4})(\d{3})(\d+)$/,'$1 $2 $3');
+document.querySelectorAll('[data-phone],[data-tel]').forEach(e => e.textContent = phTxt);
+document.querySelectorAll('[data-tel]').forEach(e => e.href = 'tel:' + ph);
+document.querySelectorAll('[data-zalo]').forEach(e => e.href = 'https://zalo.me/' + ph);
+document.querySelectorAll('[data-mail]').forEach(e => { e.textContent = EMAIL; e.href = 'mailto:' + EMAIL; });
+if (!EMAIL) ['ctEmail','ftEmail'].forEach(id => $(id).hidden = true);
+const vnd = n => n.toLocaleString('vi-VN') + ' đ';
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const icon = d => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">' +
+  d.split('|').map(p => p[0]==='c' ? `<circle cx="${p.slice(1).split(',')[0]}" cy="${p.split(',')[1]}" r="2"/>` : `<path d="${p}"/>`).join('') + '</svg>';
+$('svcs').innerHTML = svcs.map(([t,p,d]) => `<div class="svc">${icon(d)}<h3>${t}</h3><p>${p}</p></div>`).join('');
+
+const truckSvg = s => {
+  const w = 70 + s * 14, x0 = 8;
+  return `<svg viewBox="0 0 240 84" aria-hidden="true">
+    <rect x="${x0}" y="${60-28-s*2}" width="${w}" height="${28+s*2}" rx="3" fill="#eef0f2"/>
+    <rect x="${x0+w+2}" y="34" width="38" height="26" rx="4" fill="#f26a1b"/>
+    <path d="M${x0+w+18} 38h12l6 10h-18z" fill="#bfe3f5"/>
+    <rect x="${x0}" y="60" width="${w+42}" height="6" fill="#111317"/>
+    <circle cx="${x0+18}" cy="68" r="9" fill="#111317"/><circle cx="${x0+18}" cy="68" r="4" fill="#9aa2ac"/>
+    <circle cx="${x0+w+22}" cy="68" r="9" fill="#111317"/><circle cx="${x0+w+22}" cy="68" r="4" fill="#9aa2ac"/>
+  </svg>`;
+};
+$('trucks').innerHTML = trucks.map(([n,t,dim,m3,,,,c]) => `<div class="tk">${truckSvg(t)}
+  <h3>${n}<small>${c} xe</small></h3>
+  <dl><dt>Thùng</dt><dd>${dim}</dd><dt>Thể tích</dt><dd>${m3} m³</dd><dt>Phù hợp</dt><dd>${t<2?'Hàng nhỏ, phòng trọ':t<4?'Chuyển nhà 2–3 phòng':t<6?'Hàng kho, liên tỉnh':'Hàng nặng, công trình'}</dd></dl>
+  <div class="bar"><i style="width:${t/8*100}%"></i></div><div class="bl">Tải trọng ${String(t).replace('.',',')} / 8 tấn</div></div>`).join('');
+
+$('ptab').innerHTML = trucks.map(([n,,,,a,b,c]) => `<tr><td>${n}</td><td>${vnd(a)}</td><td>${vnd(b)}/km</td><td>${vnd(c)}/km</td></tr>`).join('');
+
+const opts = trucks.map((t,i) => `<option value="${i}">${t[0]}</option>`).join('');
+$('cTruck').innerHTML = opts; $('cTruck').value = 1;
+$('fTruck').innerHTML = '<option value="">Chưa rõ, nhờ tư vấn</option>' + opts;
+
+const fare = (i, km) => {
+  const [,,,,a,b,c] = trucks[i];
+  let f = a;
+  if (km > 10) f += (Math.min(km,50) - 10) * b;
+  if (km > 50) f += (km - 50) * c;
+  return f;
+};
+const calc = () => {
+  const i = +$('cTruck').value, km = Math.max(1, Math.min(2000, +$('cKm').value || 0));
+  let f = fare(i, km), notes = [];
+  if ($('cBack').checked) { f += Math.round(fare(i, km) * 0.7); notes.push('gồm chiều về'); }
+  if ($('cLoad').checked) { f += LOAD_FEE; notes.push('gồm bốc xếp ' + vnd(LOAD_FEE)); }
+  f = Math.round(f / 1000) * 1000;
+  $('cOut').textContent = vnd(f);
+  $('cNote').textContent = `${trucks[i][0]}, ${km} km` + (notes.length ? ', ' + notes.join(', ') : '') + '. Chưa gồm phí cầu đường.';
+};
+['cTruck','cKm','cLoad','cBack'].forEach(id => $(id).addEventListener('input', calc));
+$('calc').addEventListener('submit', e => e.preventDefault());
+calc();
+
+$('areas').innerHTML = areas.map(a => `<span>${a}</span>`).join('');
+$('faq').innerHTML = faq.map(([q,a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+$('yr').textContent = new Date().getFullYear();
+
+const d = new Date(); d.setDate(d.getDate() + 1);
+$('fDate').value = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+
+$('book').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = id => $(id).value.trim();
+  if (!v('fName') || !v('fFrom') || !v('fTo')) { $('fErr').textContent = 'Vui lòng nhập họ tên, điểm nhận và điểm giao.'; return; }
+  if (!/^0\d{9}$/.test(v('fPhone').replace(/[\s.]/g,''))) { $('fErr').textContent = 'Số điện thoại cần 10 số, bắt đầu bằng 0.'; return; }
+  $('fErr').textContent = '';
+  const tk = v('fTruck') === '' ? 'Nhờ tư vấn' : trucks[+v('fTruck')][0];
+  const msg = `YÊU CẦU ĐẶT XE\nHọ tên: ${v('fName')}\nSĐT: ${v('fPhone')}\nNhận hàng: ${v('fFrom')}\nGiao hàng: ${v('fTo')}\nLoại xe: ${tk}\nNgày: ${v('fDate').split('-').reverse().join('/')}\nHàng hóa: ${v('fNote') || '(chưa mô tả)'}`;
+  $('okTxt').textContent = msg;
+  $('ok').classList.add('on');
+  $('ok').scrollIntoView({block:'nearest'});
+  /* Kết nối máy chủ thật: thay đoạn trên bằng
+     fetch('/api/dat-xe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...})}) */
+});
+$('copy').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText($('okTxt').textContent); $('copy').textContent = 'Đã sao chép'; }
+  catch { $('copy').textContent = 'Hãy bôi đen và sao chép'; }
+});
+}
+</script>
+</body>
+</html>
